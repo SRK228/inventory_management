@@ -12,6 +12,7 @@ import CardPopularProducts from "./CardPopularProducts";
 import CardPurchaseSummary from "./CardPurchaseSummary";
 import CardSalesSummary from "./CardSalesSummary";
 import StatCard from "./StatCard";
+import withAuth from '../(components)/withAuth'; // Import the withAuth HOC
 
 const Dashboard = () => {
   return (
@@ -81,4 +82,4 @@ const Dashboard = () => {
   );
 };
 
-export default Dashboard;
+export default withAuth(Dashboard); // Wrap the Dashboard component with withAuth

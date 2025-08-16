@@ -1,5 +1,17 @@
 [
   {
+    "salesSummaryId": "1",
+    "totalValue": 25000.00,
+    "changePercentage": 15.5,
+    "date": "2024-02-24T00:00:00.000Z"
+  },
+  {
+    "salesSummaryId": "2",
+    "totalValue": 22000.00,
+    "changePercentage": 10.2,
+    "date": "2024-02-23T00:00:00.000Z"
+  },
+  {
     "salesSummaryId": "9234a776-e6ac-46e2-bc24-c959ce216751",
     "totalValue": 4754106.83,
     "changePercentage": 61.51,

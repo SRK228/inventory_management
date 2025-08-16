@@ -1,5 +1,26 @@
 [
   {
+    "productId": "1",
+    "name": "Laptop",
+    "price": 999.99,
+    "rating": 4.5,
+    "stockQuantity": 50
+  },
+  {
+    "productId": "2",
+    "name": "Smartphone",
+    "price": 699.99,
+    "rating": 4.8,
+    "stockQuantity": 100
+  },
+  {
+    "productId": "3",
+    "name": "Headphones",
+    "price": 199.99,
+    "rating": 4.6,
+    "stockQuantity": 75
+  },
+  {
     "productId": "d35623ee-bef6-42b2-8776-2f99f8bb4782",
     "name": "Pinkscale Blazing Star",
     "price": 456.04,
